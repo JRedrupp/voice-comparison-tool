@@ -27,7 +27,7 @@ This tool uses machine learning to analyze voice recordings and calculate how si
 
 ### 1. Clone this repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/voice-comparison-tool.git
+git clone https://github.com/JRedrupp/voice-comparison-tool.git
 cd voice-comparison-tool
 ```
 
