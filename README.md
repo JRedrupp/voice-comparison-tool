@@ -87,7 +87,6 @@ Result: Very high probability it's the same person.
 
 - **Privacy:** All processing happens locally - your audio files never leave your computer
 - **Accuracy:** Best results with clear, high-quality recordings of natural speech
-- **Use Cases:** This tool is for analysis and research. Should not be used as sole evidence for legal or critical decisions
 - **Ethics:** Ensure you have permission to analyze any voice recordings
 
 ## 🤝 Contributing
